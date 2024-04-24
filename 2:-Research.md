@@ -2,4 +2,3 @@
 
 # Justification: Prophet
 
-# Use Cases
