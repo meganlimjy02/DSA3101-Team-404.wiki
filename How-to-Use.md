@@ -7,6 +7,7 @@ Please refer to "How it Works" to set up and deploy the project before attemptin
 
 
 # For Management:
+## 1. Login
 (FE to add more steps on how to use features)
 
 
