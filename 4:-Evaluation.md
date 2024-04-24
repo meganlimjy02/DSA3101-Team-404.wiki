@@ -24,4 +24,4 @@ More technical improvements we did not manage to carry out would be hyperparamet
 
 # Dashboard: Evaluation
 As mentioned above, we will need direct feedback from MFLG staff to further improve the dashboard's usability and functionality. However, there are core issues that we have yet to resolve
-## Colour scheme
+### Colour scheme
