@@ -12,3 +12,5 @@ Optimize Resource Allocation: Utilize available service manpower resources smart
 Operational Efficiency: Automate and streamline service manpower allocation to save time.
 
 User Experience: Develop a dashboard app that is intuitive and easy for users of all ages and expertise in the F&B sector to interact with.
+
+# Project Plan
