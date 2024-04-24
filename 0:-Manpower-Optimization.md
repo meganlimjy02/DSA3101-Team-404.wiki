@@ -1,10 +1,8 @@
 # What is manpower optimization?
-(talk about in general)
+Manpower optimization is the strategic process of ensuring that a business has the right amount of staff with the right skills at the right time. It consists of forecasting the demand for a service and then aligning the workforce supply to this demand. The goal of manpower optimization is to improve organizational efficiency and decrease operational costs. This prevents overstaffing or understaffing and avoids burnout, which leads to higher productivity in the long run.
 
 # Why is it important?
-(talk about in general, bring in examples from other industries)
-
+Manpower optimization is crucial in any industry because it affects the operational efficiency and the financial health of a business directly. For example, in the healthcare industry, hospitals use manpower optimization to schedule nurses based on patient inflow predictions, and nurses' availability and capacity. This ensures that there are enough medical staff to attend to patients, leading to cost savings and improved patient care. Mercy, a healthcare organization in St. Louis, utilized predictive analytics that resulted in $4.3 million in savings. 
 
 # The F&B Industry
-(this one just explain why manpower optimization is important in F&B industry)
-
+In the F&B industry, manpower optimization is paramount due to the industry being highly influenced by factors such as seasonality, holidays, and even time of day, leading to fluctuating demand. Overstaffing can lead to unnecessary labor costs, which can erode profits. On the other hand, understaffing can lead to poor customer service and longer waiting time which will result in dissatisfied customers and hence potential loss of business. Furthermore, manpower optimization will lead to higher staff satisfaction and retention. By preventing burnout from high-paced, high-demand periods, staff are likely to be more satisfied and remain in the industry, especially during peak periods when staff shortages are common. 
