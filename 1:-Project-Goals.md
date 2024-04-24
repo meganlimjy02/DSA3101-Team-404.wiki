@@ -24,7 +24,7 @@ _**Task Allocation**_
 * Bryan Berqmans Pereira: 
 * Ethan Yeo Alsagoff: 
 * Lynn Keok: 
-* Tan Yun Xiu: 
+* Tan Yun Xiu: Account Creation, Account Deletion, Dockerization
 
 **Backend:**
 
