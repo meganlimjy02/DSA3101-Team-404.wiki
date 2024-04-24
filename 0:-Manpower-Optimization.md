@@ -8,9 +8,13 @@ For example, in the healthcare industry, hospitals use manpower optimization to 
 
 Another example is in the retail industry. Walmart, one of the most popular retailers in the world, uses advanced analytics and algorithms to optimize staffing levels based on factors such as customer traffic, sales trend and seasonal demand. Walmart changes its staffing levels to ensure there are enough employees available to aid customers and manage checkout lines efficiently. By accurately forecasting staffing needs and optimizing schedules, Walmart has been able to reduce labor costs. (Team Solytics, 2023)
 
+Another very similar example is Amazon. One of the largest global e-commerce companies in the world uses technology and data to forecast consumer activity, to ensure that there are sufficient staff to handle the peak increase in orders and deliveries. 
+
+These examples underscore the critical role of manpower optimization across sectors, driving efficiency, cost savings, and enhanced customer service. 
 
 https://revcycleintelligence.com/features/optimizing-healthcare-workforce-management-for-high-value-care
 https://solutyics.com/data-driven-hr-revolutionizing-workforce-management-with-human-capital-analytics/
+https://testlify.com/case-studies-of-workforce-planning/#googles-strategic-workforce-planning
 
 # The F&B Industry
 In the F&B industry, manpower optimization is paramount due to the industry being highly influenced by factors such as seasonality, holidays, and even time of day, leading to fluctuating demand. Overstaffing can lead to unnecessary labor costs, which can erode profits. On the other hand, understaffing can lead to poor customer service and longer waiting time which will result in dissatisfied customers and hence potential loss of business. Furthermore, manpower optimization will lead to higher staff satisfaction and retention. By preventing burnout from high-paced, high-demand periods, staff are likely to be more satisfied and remain in the industry, especially during peak periods when staff shortages are common. 
