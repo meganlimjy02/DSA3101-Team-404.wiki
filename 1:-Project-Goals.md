@@ -28,8 +28,8 @@ User Experience: Develop a dashboard app that is intuitive and easy for users of
 
 **Backend:**
 
-* Megan Lim Jia Yi: Data Synthesization, Modelling, API, Database
+* Megan Lim Jia Yi: Data Synthesization, Modelling, Testing, API, Database
 * Nur Sa’idah Syahirah Binte Saifulnizam: Web Scrapping, Modelling
 * Subramanian Janani: Modelling, Docker
-* Wang Yiling: Data Synthesization, EDA, Modelling, Database
+* Wang Yiling: Data Synthesization, EDA, Modelling, Database, Git Management
 
