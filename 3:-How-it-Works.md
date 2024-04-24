@@ -6,7 +6,7 @@ The backend component of our solution can be found in the “backend” folder o
 
 However, we will break down the process leading up to generate_timetable(start_date) for clarity, as this function builds on other functions. Figure _ below depicts the flow of our solution (Figure 2.3.2.1).
 
-![Green and White Project Phases Flowchart](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/ad802a83-db07-4e73-8668-070b0698813f)
+![Green and White Project Phases Flowchart](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/e0764842-2ce5-414c-b843-7db4d666a318)
 
 Figure 2.3.2.1: Back-End Solution Flow
 
