@@ -18,7 +18,8 @@ User Experience: Develop a dashboard app that is intuitive and easy for users of
 # Project Plan
 ****Project Timeline and Milestones****
 ![Blue Aesthetic Professional Gantt Graph (1)](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/8ecd23bd-d8af-498d-9a63-dc7258db51c8)
-**Task Allocation**
+
+_**Task Allocation**_
 
 **Frontend:**
 * Bryan Berqmans Pereira: 
