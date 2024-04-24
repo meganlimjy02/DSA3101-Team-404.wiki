@@ -10,10 +10,18 @@
 ## 1. Login
 
 ## For Staff: 
+![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/88179473/3326c521-faf3-4ed1-84a9-c3b6f85a058b)
 
-(FE to add more steps on how to use features)
+### Checking this week's schedule
+**s1** shows your schedule for this week. The color that is filled in represents the type of shift that you are working. For example, the cell that is filled with blue under the _Mon_ column and _Night_ row means that you are scheduled to work during the Monday night shift.
 
+### Inputting next week's availability
+**s2** is a table for you to edit your work availability for next week. Click on the boxes for which shifts you are free to work, then click the submit button. You may re-edit the table anytime **until the Friday of every week**, after which you will not be able to change your availability anymore.  
+**Please note** that this table is only for indicating which shifts you can work, and is not representative of your next week schedule. Your schedule for next week will be updated under **s1** on Sunday night.
 
+### Checking number of shifts worked
+You may keep track of the number of shifts you have worked throughout the week with **s3**.  
+**s4** shows you the total number of shifts you have worked per week for the past 6 weeks.
 
 ## For Management:
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/133642429/2f43d7dc-1ab1-4a84-9587-b3f5b0d29fab)
