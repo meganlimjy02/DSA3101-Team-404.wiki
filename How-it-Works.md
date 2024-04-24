@@ -1,11 +1,13 @@
 # Flow Chart
 
 
-# Login
+# Backend
 
 
-## Staff
 
 
-## Manager
+# Frontend
 
+
+
+# Deployment through Docker
