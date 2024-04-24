@@ -20,13 +20,13 @@ User Experience: Develop a dashboard app that is intuitive and easy for users of
 ![Blue Aesthetic Professional Gantt Graph (1)](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/8ecd23bd-d8af-498d-9a63-dc7258db51c8)
 **Task Allocation**
 
-**Frontend: **
+**Frontend:**
 * Bryan Berqmans Pereira: 
 * Ethan Yeo Alsagoff: 
 * Lynn Keok: 
 * Tan Yun Xiu: 
 
-**Backend: **
+**Backend:**
 
 * Megan Lim Jia Yi: Data Synthesization, Modelling, API, Database
 * Nur Sa’idah Syahirah Binte Saifulnizam: Web Scrapping, Modelling
