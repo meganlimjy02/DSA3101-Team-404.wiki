@@ -15,6 +15,7 @@ We then move onto generate_forecast(start_date), which takes in a date in “YY-
 This outputs a 1-week hourly customer occupancy forecast in the form of a dataframe. The “ds” column is the timestamp, while the “yhat” column is the customer occupancy (Figure 2.3.2.1). 
 
 ![Scheduling](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/f5f6198a-c4d5-4a58-aea6-0cae5988937c)
+
 Figure 2.3.2.1: Example output of customer occupancy forecast from prophet
 
 There are other conditions to be considered before manpower allocation, and that is resource availability. Through the front-end S.O.R.T app, we are able to store the IDs of the service staff team, their roles, their salaries, and staff availability into a database through user inputs. These are done through helper functions that call to a database known as “mydatabase”, from two collections, “users” and “availability” (Table 1)(Figure 2.3.2.4).
