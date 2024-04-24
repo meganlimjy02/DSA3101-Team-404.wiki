@@ -1,2 +1,11 @@
-#Flow Chart
+# Flow Chart
+
+
+# Login
+
+
+## Staff
+
+
+## Manager
 
