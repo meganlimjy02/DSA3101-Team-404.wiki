@@ -1,8 +1,10 @@
+# Model: Testing
+
 By running the file “Model_Evaluation.py”, one can test the customer occupancy predictions of the prophet model as the file outputs the R-squared and Mean Absolute Percentage Error (MAPE). Years 2018-2022 are reserved for training, and 2023 for testing. This file should take a few minutes to run.
 
 If this solution is improved and eventually operationalized, ensure that the model refreshes regularly with new data and recalibrates based on performance drifts to maintain and improve performance.
 
-# Model Evaluation
+# Model: Evaluation
 
 We would first like to remind readers that our data is synthetic and built on assumptions. Our model could perform differently when trained and tested on real data and trends. If time permitted, our group would have liked to learn and improve on the points mentioned.
 
@@ -14,8 +16,10 @@ Moreover, we could improve on the Event_or_Holiday regressor To increase the mod
 
 More technical improvements we did not manage to carry out would be hyperparameter tuning, cross-validation and ensembling. We were not able to fully test out all the parameters in our customer forecast and scheduling algorithms to obtain the ideal combinations. If we used cross-validation, we might be able to attain a broader outlook at the model’s performance across different times and conditions. Machine learning models like XGBoost or neural networks, in conjunction with Prophet, might capture complex nonlinear relationships better.
 
-# Other Failings
+# Model: Other Failings
 
 If this project was to be deployed, there must be more meetings with MFLG staff to understand the site/ restaurant-specific regressors and parameters. There should also be at least a few years worth of data available for proper training.
 Lack of flexibility in the gurobipy portion as we defined the timetable to begin on a Monday, and end on a Sunday as per MFLG’s practice, but this reduces applicability in other scenarios.
 For deployment, a commercial gurobipy license must be purchased for production use.
+
+# Dashboard: Evaluation
