@@ -9,11 +9,9 @@ Thus, our group aims to solve this problem statement developed from the issues m
 # Business Objectives
 We hoped to have fulfilled 3 main business objectives from our product, S.O.R.T (Scheduling of Restaurant Timings) Scheduler:
 
-Optimize Resource Allocation: Utilize available service manpower resources smartly while using computational methods to minimize costs.
-
-Operational Efficiency: Automate and streamline service manpower allocation to save time.
-
-User Experience: Develop a dashboard app that is intuitive and easy for users of all ages and expertise in the F&B sector to interact with.
+* Optimize Resource Allocation: Utilize available service manpower resources smartly while using computational methods to minimize costs.
+* Operational Efficiency: Automate and streamline service manpower allocation to save time.
+* User Experience: Develop a dashboard app that is intuitive and easy for users of all ages and expertise in the F&B sector to interact with.
 
 # Project Plan
 _**Project Timeline and Milestones**_
