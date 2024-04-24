@@ -24,6 +24,9 @@ Once directed into the management page, there is an overview of the employee shi
 To facilitate the updating of the schedule, the refresh button, when clicked, will show that it is currently refreshing and will be deactivated until the new schedule is generated and loaded. This is useful for the manager to be assured that the scheduling algorithm is working, especially since during our tests, schedule generation can take up to 15 minutes. The new schedule will be generated based on the availability of each staff for the current week, which is what each staff would have submitted in their own accounts the week before.
 
 More data on manpower cost is neatly contained above the schedule. In this section, managers can easily track the total expenditure on staff for the week, as well as the number of unique staff members scheduled to work during this period. Managers will be able to monitor and analyze their labor costs, allowing them to stay within budget and be aware of the total expenditure on staff and the number of unique staff members scheduled to work for the week.
+
+### Managing Accounts
+
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/133642429/26856792-4404-44cf-a84b-4c68aa2a7480)
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/133642429/4e351676-cd20-43c0-84ba-d62d99c78f04)
 
