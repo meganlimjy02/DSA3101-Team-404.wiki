@@ -4,55 +4,42 @@
 # Backend
 The backend component of our solution can be found in the “backend” folder of our GitHub repository “DSA3101-Team-404”. The desired output can be obtained through a single function in the “Models.py” file, and that is generate_timetable(start_date). 
 
-However, we will break down the process leading up to generate_timetable(start_date) for clarity, as this function builds on other functions. Figure _ below depicts the flow of our solution.
+However, we will break down the process leading up to generate_timetable(start_date) for clarity, as this function builds on other functions. Figure _ below depicts the flow of our solution (Figure 2.3.2.1).
 
+![Green and White Project Phases Flowchart](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/ad802a83-db07-4e73-8668-070b0698813f)
 
+Figure 2.3.2.1: Back-End Solution Flow
 
-Figure _: Back-End Solution Flow
-
-The solution begins by web scraping public holidays from the Ministry of Manpower (MOM) using get_public_holidays(year), which calls scrape_public_holidays(url, year). We used the bs4 package to do so. Thus, the model is able to detect whether a date is a Singaporean holiday without manual input.
-We then move onto generate_forecast(start_date), which takes in a date in “YY-MM-DD” format and calls get_public_holidays(year), then using prophet to train on years 2018-2023 of our synthetic data. There is also the addition of regressors such as ‘Events_or_Holidays’, and 'Day_of_Week_Monday', …, 'Day_of_Week_Sunday' from the dataset. We set the prophet growth to logistic to prevent non-negative forecasts. 
-This outputs a 1-week hourly customer occupancy forecast in the form of a dataframe. The “ds” column is the timestamp, while the “yhat” column is the customer occupancy (Figure 2.3.2.1). 
+1. The solution begins by web scraping public holidays from the Ministry of Manpower (MOM) using get_public_holidays(year), which calls scrape_public_holidays(url, year). We used the bs4 package to do so. Thus, the model is able to detect whether a date is a Singaporean holiday without manual input.
+2. We then move onto generate_forecast(start_date), which takes in a date in “YY-MM-DD” format and calls get_public_holidays(year), then using prophet to train on years 2018-2023 of our synthetic data. There is also the addition of regressors such as ‘Events_or_Holidays’, and 'Day_of_Week_Monday', …, 'Day_of_Week_Sunday' from the dataset. We set the prophet growth to logistic to prevent non-negative forecasts. 
+3. This outputs a 1-week hourly customer occupancy forecast in the form of a dataframe. The “ds” column is the timestamp, while the “yhat” column is the customer occupancy (Figure 2.3.2.2). 
 
 ![Scheduling](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/f5f6198a-c4d5-4a58-aea6-0cae5988937c)
 
-Figure 2.3.2.1: Example output of customer occupancy forecast from prophet
+Figure 2.3.2.2: Example output of customer occupancy forecast from prophet
 
-There are other conditions to be considered before manpower allocation, and that is resource availability. Through the front-end S.O.R.T app, we are able to store the IDs of the service staff team, their roles, their salaries, and staff availability into a database through user inputs. These are done through helper functions that call to a database known as “mydatabase”, from two collections, “users” and “availability” (Table 1)(Figure 2.3.2.4).
+4. There are other conditions to be considered before manpower allocation, and that is resource availability. Through the front-end S.O.R.T app, we are able to store the IDs of the service staff team, their roles, their salaries, and staff availability into a database through user inputs. These are done through helper functions that call to a database known as “mydatabase”, from two collections, “users” and “availability” (Figure 2.3.2.5).
 
-get_staff_availabilities()
-Extracts data from the availability collection, which stores the shifts that staff are available for work after their selection from the Front-End app
-get_usernames()
-Extracts the current service staff team from the users collection
-calculate_salaries()
-Extracts and maps salaries based on the roles of the current service staff team from the users collection
-find_managers()
-Extracts the current managers from the users collection
+* get_staff_availabilities(): Extracts data from the availability collection, which stores the shifts that staff are available for work after their selection from the Front-End app
+* get_usernames(): Extracts the current service staff team from the users collection
+* calculate_salaries(): Extracts and maps salaries based on the roles of the current service staff team from the users collection
+* find_managers(): Extracts the current managers from the users collection
 
-Table 1: Database Retrieval Helper Functions
+5. Through the above steps, the model can now take in customer occupancy and resource availability as conditions before running generate_timetable(start_date).
+6. As mentioned in 2.3.1, the intermediate step before generate_timetable(start_date) is to determine the optimal number of staff required in a shift so as to minimize over or undersupply. This is done using pyworkforce. We assumed that every 25 customers would require 1 service staff to infer the number of staff required at every hour. We then indicated the timings of the shifts in a binary format, as well as specify other constraints mentioned under pyworkforce in 2.3.1. These are our parameters for the pyworkforce optimization. Unfortunately, we realized that pyworkforce does not always give the lowest number of total resources (known as ‘cost’ in pyworkforce) despite the shiftwise optimization using MinAbsDifference due to possible different combinations. Thus, we have an internal function, solve_with_retries() to ensure that the total resources is the least, apart from shiftwise optimisation. This produces a list of dictionaries specifying the ideal number of staff in a shift (Figure 2.3.2.3).
 
-Through the above steps, the model can now take in customer occupancy and resource availability as conditions before running generate_timetable(start_date).
-As mentioned in 2.3.1,  the intermediate step before generate_timetable(start_date) is to determine the optimal number of staff required in a shift so as to minimize over or undersupply. This is done using pyworkforce. We assumed that every 25 customers would require 1 service staff to infer the number of staff required at every hour. We then indicated the timings of the shifts in a binary format, as well as specify other constraints mentioned under pyworkforce in 2.3.1. These are our parameters for the pyworkforce optimization. Unfortunately, we realized that pyworkforce does not always give the lowest number of total resources (known as ‘cost’ in pyworkforce) despite the shiftwise optimization using MinAbsDifference due to possible different combinations. Thus, we have an internal function, solve_with_retries() to ensure that the total resources is the least, apart from shiftwise optimisation. This produces a list of dictionaries specifying the ideal number of staff in a shift (Figure 2.3.2.2).
+![Scheduling](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/1a541cdc-5c3d-413d-9db4-b3e30ebd0376)
 
-Figure 2.3.2.2: Example output from pyworkforce. Resources=No. of staff required in a shift, with ‘day 0’ and ‘shift_1’ indicating Monday first shift up to ‘day 6’ and ‘shift_2’ indicating Sunday second shift. Status optimal means a solution can be found.
+Figure 2.3.2.3: Example output from pyworkforce. Resources=No. of staff required in a shift, with ‘day 0’ and ‘shift_1’ indicating Monday first shift up to ‘day 6’ and ‘shift_2’ indicating Sunday second shift. Status optimal means a solution can be found.
 
-Time to run generate_timetable(start_date) to fully run. The function first initializes the headers of the timetable for the week, before retrieving the service staff team using get_usernames(). The ‘shiftrequirements’ takes in the input from step 7 such that gurobipy understands the number of staff needed per shift. Afterwards, the availability of staff is set up using a dataframe and the function get_staff_availabilities(). Managers and non-managers are differentiated using find_managers(), and the algorithm ensures that each shift has one manager present. We also ensured to limit the minimum and maximum working shifts of the staff as well. We then created a list of salaries mapped to their role using calculate_salaries(), and we assumed overtime pay to be 1.5x more. These constraints are added using ‘model.addConstr’. Variables such as working hours, worker availability and overtime are added using ‘model.addVar’, with the latter two variables being binary (‘yes=1’ and ‘no=0’). Finally, we used ‘model.setObjective(Cost)’ to set the cost as the objective function, which then allows for minimization under ‘model.optimize()’.
-This takes about 5-10 minutes on average. The final output is a timetable and the manpower cost for the week, as shown in Figure 2.3.2.3.
+7. Time to run generate_timetable(start_date). The function first initializes the headers of the timetable for the week, before retrieving the service staff team using get_usernames(). The ‘shiftrequirements’ takes in the input from step 7 such that gurobipy understands the number of staff needed per shift. Afterwards, the availability of staff is set up using a dataframe and the function get_staff_availabilities(). Managers and non-managers are differentiated using find_managers(), and the algorithm ensures that each shift has one manager present. We also ensured to limit the minimum and maximum working shifts of the staff as well. We then created a list of salaries mapped to their role using calculate_salaries(), and we assumed overtime pay to be 1.5x more. These constraints are added using ‘model.addConstr’. Variables such as working hours, worker availability and overtime are added using ‘model.addVar’, with the latter two variables being binary (‘yes=1’ and ‘no=0’). Finally, we used ‘model.setObjective(Cost)’ to set the cost as the objective function, which then allows for minimization under ‘model.optimize()’.
+8. This takes about 5-10 minutes on average. The final output is a timetable and the manpower cost for the week, as shown in Figure 2.3.2.4.
 
+![Screenshot 2024-04-22 154042](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/d454bf0e-333d-43df-ba52-ac792d094ca6)
 
-
-Figure 2.3.2.3: Example output from gurobipy. Timetable and Cost in a tuple. The leftmost column is the Employee ID, and the rest of the columns indicate if the staff has to be present for the shift (1) or not (0) through binary notation
+Figure 2.3.2.4: Example output from gurobipy. Timetable and Cost in a tuple. The leftmost column is the Employee ID, and the rest of the columns indicate if the staff has to be present for the shift (1) or not (0) through binary notation.
 
 This output is then posted to the Front-End through the use of Flask API. There are also other endpoints present in the python file which allow the Back-End to work seamlessly with the MongoDB database as well as the Front-End by enabling features such as login, user management and the storing of availability.
-
-
-
-
-
-
-Figure 2.3.2.4: “user” and “availability” collections in “mydatabase”
-
-
 
 
 # Frontend
