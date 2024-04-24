@@ -23,5 +23,12 @@ More technical improvements we did not manage to carry out would be hyperparamet
 * For deployment, a commercial gurobipy license must be purchased for production use.
 
 # Dashboard: Evaluation
-As mentioned above, we will need direct feedback from MFLG staff to further improve the dashboard's usability and functionality. However, there are core issues that we have yet to resolve
+As mentioned above, we will need direct feedback from MFLG staff to further improve the dashboard's usability and functionality. However, there are core issues that we have yet to resolve.
+
 ### Colour scheme
+
+Although the current colour scheme of blue and yellow representing night and day respectively is appropriate, users with specific colour blindness might have issues distinguishing between the 2 colours, making it difficult for them to utilise the interface. This can be rectified by offering alternative colour scheme preferences that is saved for each account, but further research into what these alternative colour schemes should be is needed before implementation.
+
+### Additional functionalities
+
+As the current interfaces are designed with only its current features in mind, the addition of multiple functions to it might result in a cluttered appearance and increase difficulty during navigation. An implementation of a main hub will ideally help resolve in navigation issues, but more documentation will be required to explain the main hub of each interface.
