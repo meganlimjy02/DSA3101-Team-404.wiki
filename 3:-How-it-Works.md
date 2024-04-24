@@ -10,7 +10,7 @@
 ## Login
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/88179473/0788392e-6d8a-4fd3-821a-7f1725fd9445)  
 
-Navigate to the login tab corresponding to your role and enter your username and password to login.  
+Navigate to the login tab corresponding to your role and enter your username and password to log in.  
 *Staff: If you have forgotten your password, let a manager know and they will help you with resetting your password.
 
 ## For Staff: 
