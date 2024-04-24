@@ -12,6 +12,7 @@
 
 Navigate to the login tab corresponding to your role and enter your username and password to log in.  
 *Staff: If you have forgotten your password, let a manager know and they will help you with resetting your password.
+*Managers: To check your own personal schedule and update your next week schedule, log in through the staff tab and use the same username and password.
 
 ## For Staff: 
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/88179473/3326c521-faf3-4ed1-84a9-c3b6f85a058b)
