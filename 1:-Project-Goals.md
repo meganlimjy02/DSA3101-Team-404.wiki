@@ -16,7 +16,8 @@ Operational Efficiency: Automate and streamline service manpower allocation to s
 User Experience: Develop a dashboard app that is intuitive and easy for users of all ages and expertise in the F&B sector to interact with.
 
 # Project Plan
-****Project Timeline and Milestones****
+_**Project Timeline and Milestones**_
+
 ![Blue Aesthetic Professional Gantt Graph (1)](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/8ecd23bd-d8af-498d-9a63-dc7258db51c8)
 
 _**Task Allocation**_
