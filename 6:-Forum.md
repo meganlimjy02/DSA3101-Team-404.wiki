@@ -6,3 +6,6 @@ Insert Colab
 
 # Discussions
 Insert forms or sheets
+
+# FAQ
+Insert forms?
