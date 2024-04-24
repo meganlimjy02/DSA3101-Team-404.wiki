@@ -18,8 +18,8 @@ More technical improvements we did not manage to carry out would be hyperparamet
 
 # Model: Other Failings
 
-If this project was to be deployed, there must be more meetings with MFLG staff to understand the site/ restaurant-specific regressors and parameters. There should also be at least a few years worth of data available for proper training.
-Lack of flexibility in the gurobipy portion as we defined the timetable to begin on a Monday, and end on a Sunday as per MFLG’s practice, but this reduces applicability in other scenarios.
-For deployment, a commercial gurobipy license must be purchased for production use.
+* If this project was to be deployed, there must be more meetings with MFLG staff to understand the site/ restaurant-specific regressors and parameters. There should also be at least a few years worth of data available for proper training.
+* Lack of flexibility in the gurobipy portion as we defined the timetable to begin on a Monday, and end on a Sunday as per MFLG’s practice, but this reduces applicability in other scenarios.
+* For deployment, a commercial gurobipy license must be purchased for production use.
 
 # Dashboard: Evaluation
