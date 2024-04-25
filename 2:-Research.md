@@ -1,7 +1,7 @@
 # Literature Review
 1. Autoregressive Integrated Moving average (ARIMA)
 Literature Review: Forecasting in Short-Term Planning and Management for a Casino Buffet Restaurant.
-The double moving average (DMA) demonstrated the lowest scores in forecasting customer counts at a buffet restaurant in a casino as compared to multiple regression, exponential smoothing, and Holt-Winter’s additive seasonal model. ARIMA is more complex and captures correlation in the data at 2 consecutive time points. It combines autoregressive, differencing, and moving average components, making it capable of capturing both short-term and long-term dependencies in the data.
+The double moving average (DMA) demonstrated the lowest absolute error scores in forecasting customer counts at a buffet restaurant in a casino as compared to multiple regression, exponential smoothing, and Holt-Winter’s additive seasonal model. ARIMA is more complex and captures correlation in the data at 2 consecutive time points. It combines autoregressive, differencing, and moving average components, making it capable of capturing both short-term and long-term dependencies in the data.
 
 2. Prophet 
 Literature Review: Time series analysis and forecasting of coronavirus disease in Indonesia using ARIMA model and PROPHET.
