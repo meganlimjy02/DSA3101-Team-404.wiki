@@ -9,7 +9,7 @@
 
 * **Gurobipy**: GurobiPy is the Python interface to Gurobi, which is a mathematical optimization solver designed to solve a wide range of optimization problems efficiently. GurobiPy thus allows users to formulate optimization problems in Python by constructing mathematical models, defining objectives, constraints and parameters, and finally solving to find optimal solutions. Additionally, GurobiPy is not only capable of handling large-scale optimization problems with millions of variables and constraints but also seamlessly integrates with other Python libraries such as NumPy and Pandas. By integrating GurobiPy into Python-based workflows, users can optimize resource allocation and decision-making processes, cutting costs and improving overall efficiency.
 
-## Workflow
+## How to Run
 The backend component of our solution can be found in the “backend” folder of our GitHub repository “DSA3101-Team-404”. The desired output can be obtained through a single function in the “Models.py” file, and that is generate_timetable(start_date). 
 
 However, we will break down the process leading up to generate_timetable(start_date) for clarity, as this function builds on other functions. Figure _ below depicts the flow of our solution (Figure 2.3.2.1).
