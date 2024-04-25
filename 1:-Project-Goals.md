@@ -30,6 +30,6 @@ _**Task Allocation**_
 
 * Megan Lim Jia Yi: Data Synthesization, Modelling, Testing, API, Database
 * Nur Sa’idah Syahirah Binte Saifulnizam: Web Scrapping, Modelling
-* Subramanian Janani: Modelling, Docker
+* Subramanian Janani: Modelling, Dockerization
 * Wang Yiling: Data Synthesization, EDA, Modelling, Database, Git Management
 
