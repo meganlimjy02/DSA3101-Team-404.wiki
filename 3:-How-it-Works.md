@@ -99,7 +99,7 @@ More data on manpower cost is neatly contained above the schedule. In this secti
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/133642429/26856792-4404-44cf-a84b-4c68aa2a7480)
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/133642429/4e351676-cd20-43c0-84ba-d62d99c78f04)
 
-Figure 2.3.2.9: Screenshot of the Account management page and Add/remove page
+Figure 2.3.2.9: Screenshot of the Account management page and with create account popup.
 
 
 The ‘Manage Accounts’ button leads managers to the account management dashboard. This extra dashboard enables scalability of the workforce, and allows managers to create new accounts for incoming staff or delete accounts for individuals who are no longer working within the organization. This feature is restricted to managerial personnel only. By doing so, it helps to maintain control over its user accounts and upholds security and privacy protocols., ensuring compliance with internal policies and regulatory requirements. 
