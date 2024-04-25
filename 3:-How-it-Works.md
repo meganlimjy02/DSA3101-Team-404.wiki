@@ -89,7 +89,3 @@ More data on manpower cost is neatly contained above the schedule. In this secti
 
 The ‘Manage Accounts’ button leads managers to the account management dashboard. This extra dashboard enables scalability of the workforce, and allows managers to create new accounts for incoming staff or delete accounts for individuals who are no longer working within the organization. This feature is restricted to managerial personnel only. By doing so, it helps to maintain control over its user accounts and upholds security and privacy protocols., ensuring compliance with internal policies and regulatory requirements. 
 
-
-
-
-# Deployment through Docker
