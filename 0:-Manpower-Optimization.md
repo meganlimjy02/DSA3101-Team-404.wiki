@@ -16,5 +16,5 @@ https://revcycleintelligence.com/features/optimizing-healthcare-workforce-manage
 https://solutyics.com/data-driven-hr-revolutionizing-workforce-management-with-human-capital-analytics/
 https://testlify.com/case-studies-of-workforce-planning/#googles-strategic-workforce-planning
 
-# The F&B Industry
+# Manpower Optimization in the F&B Industry
 In the F&B industry, manpower optimization is paramount due to the industry being highly influenced by factors such as seasonality, holidays, and even time of day, leading to fluctuating demand. Overstaffing can lead to unnecessary labor costs, which can erode profits. On the other hand, understaffing can lead to poor customer service and longer waiting time which will result in dissatisfied customers and hence potential loss of business. Furthermore, manpower optimization will lead to higher staff satisfaction and retention. By preventing burnout from high-paced, high-demand periods, staff are likely to be more satisfied and remain in the industry, especially during peak periods when staff shortages are common. 
