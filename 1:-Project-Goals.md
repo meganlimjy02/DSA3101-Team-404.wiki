@@ -1,9 +1,9 @@
 # Background
-In collaboration with Mount Faber Leisure Group (MFLG), this project seeks to improve manpower optimization for one of their restaurants, Good Old Days. The company has expressed difficulty in allocating manpower due to unpredictable customer surges. However, in deploying manpower, it is also important to account for manpower costs. 
+In collaboration with Mount Faber Leisure Group (MFLG), this project seeks to improve manpower optimization for one of their restaurants, Good Old Days. The company has expressed difficulty in allocating manpower due to unpredictable customer surges. However, in deploying manpower, it is also important to account for manpower costs.
 
-The restaurant operates from 10am-10pm daily, with an estimated service team of 7 full-timers and 5 part-timers, as well as a maximum seating occupancy of 250 people. Service staff types are: Manager, Full-time and Part-time. We assumed that the hourly pay for a manager or full-timer is about $12, and $15 for a part-timer Thus, the pay per shift would be $60 and $75 respectively. 
+Thus, our group aims to solve this problem statement developed from the issues mentioned above: **How can a restaurant optimize service manpower allocation to minimize costs according to customer demand? **
 
-Thus, our group aims to solve this problem statement developed from the issues mentioned above: How can a restaurant optimize service manpower allocation to minimize costs according to customer demand?
+The restaurant operates from 10am-10pm daily, split into two shifts per day, with a maximum seating occupancy of 250 people. The service team is assumed to consist of 7 full-timers and 5 part-timers, and service staff types are: Manager, Full-time and Part-time. A Manager is assumed to be both a service staff, as well as a communicator to the internal management office. Additionally, every shift must have a Manager present. We assumed that the hourly pay for a Manager or Part-timer is $15, and Full-timer is $12. Thus, the pay per shift would be $75 and $60 respectively. 
 
 ![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/3e8cd2d0-fbba-4fec-9a56-3bbdcccb008a)
 
