@@ -3,8 +3,9 @@ In collaboration with Mount Faber Leisure Group (MFLG), this project seeks to im
 
 The restaurant operates from 10am-10pm daily, with an estimated service team of 7 full-timers and 5 part-timers, as well as a maximum seating occupancy of 250 people. Service staff types are: Manager, Full-time and Part-time. We assumed that the hourly pay for a manager or full-timer is about $12, and $15 for a part-timer Thus, the pay per shift would be $60 and $75 respectively. 
 
-# Problem Statement
 Thus, our group aims to solve this problem statement developed from the issues mentioned above: How can a restaurant optimize service manpower allocation to minimize costs according to customer demand?
+
+![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/3e8cd2d0-fbba-4fec-9a56-3bbdcccb008a)
 
 # Business Objectives
 We hoped to have fulfilled 3 main business objectives from our product, S.O.R.T (Scheduling of Restaurant Timings) Scheduler:
