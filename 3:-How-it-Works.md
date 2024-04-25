@@ -22,7 +22,7 @@ Figure 2.3.2.1: Back-End Solution Flow
 2. We then move onto generate_forecast(start_date), which takes in a date in “YY-MM-DD” format and calls get_public_holidays(year), then using prophet to train on years 2018-2023 of our synthetic data. There is also the addition of regressors such as ‘Events_or_Holidays’, and 'Day_of_Week_Monday', …, 'Day_of_Week_Sunday' from the dataset. We set the prophet growth to logistic to prevent non-negative forecasts. 
 3. This outputs a 1-week hourly customer occupancy forecast in the form of a dataframe. The “ds” column is the timestamp, while the “yhat” column is the customer occupancy (Figure 2.3.2.2). 
 
-![Scheduling](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/f5f6198a-c4d5-4a58-aea6-0cae5988937c)
+![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/9e4a26ab-3135-4077-997f-35b978a206c7)
 
 Figure 2.3.2.2: Example output of customer occupancy forecast from prophet
 
