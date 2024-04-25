@@ -1,11 +1,11 @@
 Hi reader, share your ideas here!
 
 # Codes
-Insert Colab
+Insert Google Colab
 
 
 # Discussions
-Insert forms or sheets
+Insert Reddit
 
 # FAQ
-Insert forms?
+Insert Google Forms
