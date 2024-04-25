@@ -1,7 +1,7 @@
 Introducing S.O.R.T (Scheduling of Restaurant Timings)
 
 # Flow Chart
-![Green and White Project Phases Flowchart (1)](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/d62c372c-52a1-401f-8406-4b05548f5400)
+![Green and White Project Phases Flowchart (2)](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/d0ce9517-cea7-477e-b5bb-f79d8c4138ed)
 
 
 # Backend
