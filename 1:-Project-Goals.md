@@ -21,9 +21,9 @@ _**Project Timeline and Milestones**_
 _**Task Allocation**_
 
 **Frontend:**
-* Bryan Berqmans Pereira: 
-* Ethan Yeo Alsagoff: 
-* Lynn Keok: 
+* Bryan Berqmans Pereira: Management page 
+* Ethan Yeo Alsagoff: Login page, APIs
+* Lynn Keok: Staff page, APIs
 * Tan Yun Xiu: Account Creation, Account Deletion, Dockerization
 
 **Backend:**
