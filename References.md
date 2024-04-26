@@ -2,3 +2,5 @@ De Vries, J., Roy, D., & De Koster, R. (2018). Worth the wait? How restaurant wa
 
 Lachmandas. N. (2021, June 3). Singapore Business Review. https://sbr.com.sg/food-beverage/commentary/lower-satisfaction-and-loyalty-amongst-singaporeans-who-encounter-long-wait
 
+LaPointe, J. (2020, May 4). Optimizing Healthcare Workforce Management for high-value care. RevCycleIntelligence. https://revcycleintelligence.com/features/optimizing-healthcare-workforce-management-for-high-value-care 
+
