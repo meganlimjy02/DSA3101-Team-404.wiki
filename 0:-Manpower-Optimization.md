@@ -10,7 +10,9 @@ Another example is in the retail industry. Walmart, one of the most popular reta
 
 Another very similar example is Amazon. One of the largest global e-commerce companies in the world uses technology and data to forecast consumer activity, to ensure that there are sufficient staff to handle the peak increase in orders and deliveries. (Testlify, 2023)
 
-These examples underscore the critical role of manpower optimization across sectors, driving efficiency, cost savings, and enhanced customer service. 
+These examples underscore the critical role of manpower optimization across sectors, driving efficiency, cost savings, and enhanced customer service.
+
+While we are no McKinsey, here is an article about the impact that effective manpower optimization can bring: https://www.mckinsey.com/capabilities/operations/our-insights/smart-scheduling-how-to-solve-workforce-planning-challenges-with-ai 
 
 # Manpower Optimization in the F&B Industry
 In the F&B industry, manpower optimization is paramount due to the industry being highly influenced by factors such as seasonality, holidays, and even time of day, leading to fluctuating demand. Overstaffing can lead to unnecessary labor costs, which can erode profits. Customer service is also imperative in F&B and optimizing manpower could lead to better customer relationships. Studies have shown that restaurants with longer waiting times often lead to reneging or longer revisiting behaviour from customers, reducing customer satisfaction, loyalty as well as profits (Lachmandas, 2021)(De Vries et al., 2018). Furthermore, manpower optimization will lead to higher staff satisfaction and retention. By preventing burnout from high-paced, high-demand periods, staff are likely to be more satisfied and remain in the industry, especially during peak periods when staff shortages are common. 
