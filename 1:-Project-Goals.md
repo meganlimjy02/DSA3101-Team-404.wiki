@@ -29,7 +29,7 @@ We hoped to have fulfilled 3 main business objectives from our product, S.O.R.T 
 | Bryan Berqmans Pereira  | Management Page  |
 | Ethan Yeo Alsagoff  | Login Page<br /> API  |
 | Lynn Keok  | Staff Page<br /> API  |
-| Tan Yun Xiu  | Account Creation<br /> Account Deletion<br /> Dockerization  |
+| Tan Yun Xiu  | Account Creation and Deletion Page<br /> Dockerization  |
 
 
 **Backend:**
