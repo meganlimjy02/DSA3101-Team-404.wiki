@@ -4,4 +4,6 @@ Lachmandas. N. (2021, June 3). Singapore Business Review. https://sbr.com.sg/foo
 
 LaPointe, J. (2020, May 4). Optimizing Healthcare Workforce Management for high-value care. RevCycleIntelligence. https://revcycleintelligence.com/features/optimizing-healthcare-workforce-management-for-high-value-care 
 
-Team Solutyics. (2023, December 1). Data-driven HR: Revolutionizing Workforce Management with human capital analytics. Solutyics. https://solutyics.com/data-driven-hr-revolutionizing-workforce-management-with-human-capital-analytics/ 
+Team Solutyics. (2023, December 1). Data-driven HR: Revolutionizing Workforce Management with human capital analytics. https://solutyics.com/data-driven-hr-revolutionizing-workforce-management-with-human-capital-analytics/ 
+
+Testlify. (2023, October 27). Case studies of successful workforce planning programs. https://testlify.com/case-studies-of-workforce-planning/#googles-strategic-workforce-planning 
