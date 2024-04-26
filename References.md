@@ -1,1 +1,4 @@
-1. 
+De Vries, J., Roy, D., & De Koster, R. (2018). Worth the wait? How restaurant waiting time influences customer behavior and revenue. Journal of Operations Management, 63(1), 59–78. https://doi.org/10.1016/j.jom.2018.05.001
+
+Lachmandas. N. (2021, June 3). Singapore Business Review. https://sbr.com.sg/food-beverage/commentary/lower-satisfaction-and-loyalty-amongst-singaporeans-who-encounter-long-wait
+
