@@ -22,3 +22,4 @@ In the F&B industry, manpower optimization is paramount due to the industry bein
 https://sbr.com.sg/food-beverage/commentary/lower-satisfaction-and-loyalty-amongst-singaporeans-who-encounter-long-wait
 https://onlinelibrary.wiley.com/doi/10.1016/j.jom.2018.05.001
   
+![image](https://github.com/meganlimjy02/DSA3101-Team-404/assets/156450157/37286755-3870-4136-bf2d-4fe29e201f80)
